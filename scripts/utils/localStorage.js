@@ -4,9 +4,10 @@
  */
 
 import { initialTasks } from './initialData.js';
+
 /**
  * Saves the current tasks array to localStorage.
- 
+ */
 export function saveToLocalStorage() {
   localStorage.setItem('tasks', JSON.stringify(initialTasks));
 }
