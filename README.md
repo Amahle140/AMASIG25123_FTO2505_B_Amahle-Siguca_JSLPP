@@ -91,7 +91,7 @@ https://www.veed.io/view/e86d6359-ce74-459b-8113-1f8135e34fe0?panel=share
 - Documented with **JSDoc** comments.
 
 ## Netlify link
-
+https://689f250cae1594b2d9bc2dfb--peppy-halva-77e68e.netlify.app/
 
 ---
 
