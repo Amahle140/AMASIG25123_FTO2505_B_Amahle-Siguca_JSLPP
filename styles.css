@@ -118,7 +118,7 @@ body.dark .Sidebar {
 
 
 .heading{
-  height: 80%;
+  height: 90%;
 }
 
 .heading,
@@ -133,8 +133,6 @@ body.dark .Sidebar,
 body.dark .main-body {
   background-color:#20212C;; /* or darker shade you prefer */
 }
-
-
 
 
 
@@ -235,17 +233,6 @@ display: inline;
 .priority-low {
   background-color: green;
 }
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -613,13 +600,15 @@ body.dark .modal-content {
   width: 12px;
 }
 #ball-2 {
-  background-color: #8471f2;
+  background-color: rgba(132, 113, 242, 1);
+;
   border-radius: 50%;
   height: 12px;
   width: 12px;
 }
 #ball-3 {
-  background-color: #67e2ae;
+  background-color:  rgba(103, 226, 174, 1);
+;
   border-radius: 50%;
   height: 12px;
   width: 12px;
@@ -721,7 +710,7 @@ height: auto;
   .tasks {
    font-size: 14px;
     width: 80%;
-    gap: 16px;
+    gap: 16px;/* Indicate it's clickable */
     padding: 16px;
   }
 
