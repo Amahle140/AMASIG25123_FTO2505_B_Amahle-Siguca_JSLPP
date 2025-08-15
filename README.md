@@ -81,6 +81,9 @@ In this project, I:
 - Saved priority to local storage.
 - Sorted tasks in columns by priority (High → Low).
 
+## Presentation Link
+https://www.veed.io/view/e86d6359-ce74-459b-8113-1f8135e34fe0?panel=share
+
 ---
 
 ## 🧹 Code Quality
