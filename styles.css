@@ -5,6 +5,16 @@
 * {
   box-sizing: border-box; /* Ensures padding and border are included in total element size */
 }
+:root {
+  --primary-color: #ffffff;
+  --secondary-color: #f4f7fd;
+  --primary-font-color: #000000;
+  --secondary-font-color: #828fa3;
+  --primary-btn-color: #635fc7;
+  --primary-box-shadow: 0px 4px 6px rgba(54, 78, 126, 0.1015); /* Subtle shadow for card depth */
+  --sidebar-width: 300px; /* Sidebar fixed width */
+}
+
 
 .tasks {
   display: flex;
@@ -50,6 +60,8 @@ body {
   font-optical-sizing: auto;
   font-style: normal;
   height: 100vh;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  
 }
 
 .main-body {
@@ -595,7 +607,7 @@ body.dark .modal-content {
   margin-top: 20px;
 }
 #ball-1 {
-  background-color: #481a8eff;
+  background-color: rgb(26, 142, 132);
   border-radius: 50%;
   height: 12px;
   width: 12px;
