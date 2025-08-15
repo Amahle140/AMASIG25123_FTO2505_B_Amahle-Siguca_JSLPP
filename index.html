@@ -1,112 +1,122 @@
+
+
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;1,400&display=swap"
-      rel="stylesheet"
-    />
-
-    <link rel="stylesheet" href="./styles.css" />
-    <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="./assets/favicon.svg"
-    />
-    <script type="module" src="./script.js"></script>
-    <title>Kanban Task Management</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Kanban board</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
 
   <body>
-    <!-- Navigation Sidebar: Contains the logo, navigation links for boards, and theme toggle. -->
-    <nav class="side-bar" id="side-bar-div">
-      <div id="side-logo-div">
-        <img id="logo" src="./assets/logo-light.svg" alt="logo-light" />
-      </div>
+    <!-- Sidebar toggle -->
+    <button id="toggle-sidebar-btn" class="toggle-sidebar-btn">
+      <span id="toggle-icon">🚫</span>
+      <span id="side-dis">Hide Sidebar</span>
+    </button>
 
-      <div class="boards-nav-links-div" id="boards-nav-links-div">
-        <h4 id="headline-sidepanel">ALL BOARDS (1)</h4>
-        <button class="board-btn">Launch Career</button>
+    <!-- Sidebar -->
+    <nav class="Sidebar">
+      <div>
+        <div class="idea">
+        <img class="desktop-only" src=".vscode/assets/favicon.svg" alt="logo" />
+              <h2 class="kan">Kanban  </h2>
+
+     </div>
+        <h4 id="side-heading">ALL BOARDS (1)</h4>
+        <button class="desktop-btn">Launch Career</button>
+        <div class="toggle-container">
+          <img src=".vscode/assets/Build UI for onboard (1).png" id="light" />
+          <input type="checkbox" class="checkbox" id="chk" />
+          <label class="label" for="chk"><div class="ball"></div></label>
+          <img src=".vscode/assets/Build UI for onboard.png" id="dark" />
+        </div>
       </div>
-      <div id="sidebar-controls">
-            <!-- Theme Toggle -->
-            <div class="theme-toggle">
-              <span class="emoji">🌞</span>
-              <label class="switch">
-                <input type="checkbox" id="theme-switch">
-                <span class="slider"></span>
-              </label>
-              <span class="emoji">🌚</span>
-            </div>
-          
-            <!-- Hide Sidebar Button -->
-            <button class="hide-sidebar-btn">
-                <span class="emoji">🚫</span>
-              Hide Sidebar
-            </button>
-          </div>
-      
     </nav>
 
-    <!-- Main Layout: Header with board title, add task button, and main content area for task columns. -->
-    <div id="layout">
-      <header id="header" class="sticky-header">
-        <div class="header-name-div">
-          <img
-            src="./assets/favicon.svg"
-            alt="logo-mobile"
-            class="logo-mobile"
-          />
-          <h2 class="header-board-name" id="header-board-name">
-            Launch Career
-          </h2>
-          </div>
-          <button id="add-task-btn">+ Add New Task</button>
-      </header>
+    <!-- Header -->
+  <header class="heading">
+            <img class="mobile-only"src=".vscode/assets/favicon.svg" alt="Mobile-logo" />
+      <div class="btn">
+        <h2 class="header-heading">Launch Career</h2>
+        <button id="add-task-btn" class="add-task-btn">+<span id="dis">Add New Task</span> </button>
+        <button id="mobile-btn">+</button>
+      </div>
+    </header>
 
-      <div class="container">
-        <main class="card-column-main">
-          <!-- Task Columns: Display tasks grouped by status (TODO, DOING, DONE). -->
-          <div class="column-div" data-status="todo">
-            <div id="todo-head-div" class="column-head-div">
-              <span class="dot" id="todo-dot"></span>
-              <h4 id="toDoText" class="columnHeader">TODO (4)</h4>
-            </div>
-            <!-- Tasks container for TODO -->
-            <div class="tasks-container">
-              <div class="task-div">Launch Epic Career 🚀</div>
-              <div class="task-div">Conquer React⚛️</div>
-              <div class="task-div">Understand Databases⚙️</div>
-              <div class="task-div">Crush Frameworks🖼️</div>
-            </div>
+
+
+
+
+
+    <!-- Main Board -->
+    <div class="main-body">
+      <main class="list-section">
+        <!-- TODO -->
+        <div>
+          <div class="balls">
+            <span id="ball-1"></span>
+            <h4 class="ball-container">TODO</h4>
           </div>
-          <!-- DOING Column -->
-          <div class="column-div" data-status="doing">
-            <div id="doing-head-div" class="column-head-div">
-              <span class="dot" id="doing-dot"></span>
-              <h4 id="doingText" class="columnHeader">DOING (2)</h4>
-            </div>
-            <!-- Tasks container for DOING -->
-            <div class="tasks-container">
-              <div class="task-div">Master JavaScript 💛</div>
-              <div class="task-div">Never Give Up 🏆</div>
-            </div>
+          <div id="todo-column"></div>
+        </div>
+        <!-- DOING -->
+        <div>
+          <div class="balls">
+            <span id="ball-2"></span>
+            <h4 class="ball-container">DOING</h4>
           </div>
-          <!-- DONE Column -->
-          <div class="column-div" data-status="done">
-            <div id="done-head-div" class="column-head-div">
-              <span class="dot" id="done-dot"></span>
-              <h4 id="doneText" class="columnHeader">DONE (2)</h4>
-            </div>
-            <!-- Tasks container for DONE -->
-            <div class="tasks-container">
-              <div class="task-div">Explore ES6 Features 🚀</div>
-              <div class="task-div">Have fun 🥳</div>
-            </div>
+          <div id="doing-column"></div>
+        </div>
+        <!-- DONE -->
+        <div>
+          <div class="balls">
+            <span id="ball-3"></span>
+            <h4 class="ball-container">DONE</h4>
           </div>
-        </main>
+          <div id="done-column"></div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <button class="close-modal">&times;</button>
+        <h2>Edit Task</h2>
+
+        <label>Title:</label>
+        <input type="text" id="modalTitle" />
+
+        <label>Description:</label>
+        <textarea id="modalDes" rows="4"></textarea>
+
+        <label>Status:</label>
+        <select id="modalStatus">
+          <option value="todo">To Do</option>
+          <option value="doing">Doing</option>
+          <option value="done">Done</option>
+        </select>
+
+<label>Priority:</label>
+<select id="modalPriority">
+  <option value="urgent">Urgent</option>
+  <option value="medium" selected>Medium</option>
+  <option value="low">Low</option>
+</select>
+        <div id="loading-indicator" class="hidden">Loading tasks...</div>
+
+
+        <div class="sav-del">
+          <button id="saveTask">Save</button>
+          <button id="deleteTask">Delete</button>
+        </div>
       </div>
     </div>
+
+    <script src="script.js" defer></script>
+   
+
   </body>
 </html>
