@@ -90,6 +90,9 @@ https://www.veed.io/view/e86d6359-ce74-459b-8113-1f8135e34fe0?panel=share
 - Used **clear variable/function names**.
 - Documented with **JSDoc** comments.
 
+## Netlify link
+
+
 ---
 
 ## 🚀 How to Run This Project Locally
